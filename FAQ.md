@@ -22,7 +22,7 @@
 
 **Q. Is (datapack/mod) compatible with Tectonic?**
 
-**A.** More information coming soon on it's own page
+**A.** Please read [this wiki page](https://github.com/ApolloDatapacks/tectonic/wiki/Tectonic-Compatibilities).
 
 ## Server FAQ
 
