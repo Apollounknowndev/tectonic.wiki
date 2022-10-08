@@ -1,3 +1,29 @@
+## General FAQ
+
+
+
+**Q. Should I choose the mod version or the datapack version?**
+
+**A.** The mod version has a fix for untranslated biome names built in. It also applies itself to all worlds you create. _Due to technical issues, this means you cannot create Superflat worlds with the Tectonic mod installed._
+
+
+
+**Q. Where is the config?**
+
+**A.** There is no config, so to modify the pack you will have to directly modify the code of the pack yourself. _A guide on how to modify the pack on your own is coming soon._
+
+
+
+**Q. Is there a version for (game version)?**
+
+**A.** Tectonic is build for versions 1.19 and above. There is a 1.18.2 backport in development, but due to technical limitations it is impossible to make versions of Tectonic for anything before 1.18.2.
+
+
+
+**Q. Is (datapack/mod) compatible with Tectonic?**
+
+**A.** More information coming soon on it's own page
+
 ## Server FAQ
 
 
