@@ -8,7 +8,7 @@ This list will inform you of the datapacks and mods compatible (and incompatible
 ***
 
 ### Worldgen Packs
-* Arboria: ー
+* Arboria: ❌
 * Terralith: ❌
 * William Wyther's Overhauled Overworld: ❌
 
