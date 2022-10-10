@@ -11,8 +11,8 @@ This list will inform you of the datapacks and mods compatible (and incompatible
 * Arboria: ー
 * Terralith: ❌
 * William Wyther's Overhauled Overworld: ❌
-* Biomes O Plenty: ❌
-* Oh the Biomes You'll Go: ❌
+* Biomes O Plenty: ー ([Cyanide](https://www.curseforge.com/minecraft/mc-mods/cyanide-fabric) must be installed)
+* Oh the Biomes You'll Go: ー ([Cyanide](https://www.curseforge.com/minecraft/mc-mods/cyanide-fabric) must be installed)
 
 ### Structure Packs
 * Repurposed Structures: ✔️
