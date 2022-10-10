@@ -8,7 +8,7 @@ This list will inform you of the datapacks and mods compatible (and incompatible
 ***
 
 ### Worldgen Packs
-* Arboria: ー
+* Arboria: ー ([Cyanide](https://www.curseforge.com/minecraft/mc-mods/cyanide-fabric) must be installed)
 * Terralith: ❌
 * William Wyther's Overhauled Overworld: ❌
 * Biomes O Plenty: ー ([Cyanide](https://www.curseforge.com/minecraft/mc-mods/cyanide-fabric) must be installed)
