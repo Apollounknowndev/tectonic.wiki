@@ -11,6 +11,8 @@ This list will inform you of the datapacks and mods compatible (and incompatible
 * Arboria: ー
 * Terralith: ❌
 * William Wyther's Overhauled Overworld: ❌
+* Biomes O Plenty: ❌
+* Oh the Biomes You'll Go: ❌
 
 ### Structure Packs
 * Repurposed Structures: ✔️
