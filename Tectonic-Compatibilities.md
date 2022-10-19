@@ -8,12 +8,12 @@ This list will inform you of the datapacks and mods compatible (and incompatible
 ***
 
 ### Worldgen Packs
-* Arboria: ー ([Cyanide](https://www.curseforge.com/minecraft/mc-mods/cyanide-fabric) must be installed)
+* Arboria: ✔️ (As of [v1.0.2](https://github.com/ApolloDatapacks/tectonic/releases/tag/mc1.19-1.0.2))
 * Biomes O Plenty: ー ([Cyanide](https://www.curseforge.com/minecraft/mc-mods/cyanide-fabric) must be installed)
 * Oh the Biomes You'll Go: ー ([Cyanide](https://www.curseforge.com/minecraft/mc-mods/cyanide-fabric) must be installed)
 * Terralith: ❌
 * William Wyther's Overhauled Overworld: ❌
-* Continents: ❌
+* Continents: ー (As of [v1.0.1](https://github.com/ApolloDatapacks/tectonic/releases/tag/mc1.19-1.0.1))
 
 ### Structure Packs
 * Repurposed Structures: ✔️
