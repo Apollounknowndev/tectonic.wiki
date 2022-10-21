@@ -24,4 +24,43 @@
 
 
 ## Biomes
-_Coming soon..._
+
+As of v1.0, Tectonic adds 26 new biomes, many of which are variants to existing biomes.
+Images for all biomes coming soon.
+
+### Underground River Biomes
+
+ - Lush River
+   - Moss and Glow Berries hang from the ceiling of this biome. This biome (and all others with the exception of the Coral and Ancient river) have a gravel floor instead of stone floor.
+
+ - Dripstone River
+   - Dripstone clusters and pillars fill this biome.
+
+ - Lantern River
+   - Lanterns on chains hang from the ceiling of this biome.
+
+ - Icy River
+   - The top layer of water in this biome is replaced with ice.
+
+ - Coral River
+   - The floor of this biome is sand, and coral/sea pickles also generate.
+
+ - Ancient River
+   - All stone in this biome is replaced with Deepslate. Soul Lanterns hang from the ceiling, and there is no special floor block.
+
+### Oceanside Cliff Biomes
+
+ - Icy Cliffs
+   - Ice stalagmites and stalagtites generator under the overhangs in this biome. The top layers of the biome are snow blocks instead of stone.
+
+ - Cold Cliffs
+   - Identical to the Stony Cliffs, but with water colors matching the Cold Ocean biome.
+
+ - Lukewarm Cliffs
+   - Identical to the Stony Cliffs, but with water colors matching the Lukewarm Ocean biome.
+
+ - Sandstone Cliffs
+   - Stone in this biome is replaced with Sandstone, and the top layers of the biome are Sand.
+
+### Other Biomes
+Coming soon
