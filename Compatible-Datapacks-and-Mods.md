@@ -20,11 +20,11 @@ This list will inform you of the datapacks and mods compatible (and incompatible
 ### Structure Packs
 * Repurposed Structures: ✔️
 * ChoiceTheorem's Overhauled Villages: ✔️
+* Towns and Towers: ✔️
 * Apollo's Additional Structures: ✔️
 * When Dungeons Arise: ✔️
 * Dungeon Now Loading: ー
 * Immersive Structures: ー
-* Towns and Towers: ー
 * Hopo Better Mineshafts: ー
 * Hopo Better Underwater Ruins: ー
 * Hope Better Ruined Portals: ー
