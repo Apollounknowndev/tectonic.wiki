@@ -27,4 +27,4 @@ This list will inform you of the datapacks and mods compatible (and incompatible
 * Immersive Structures: ー
 * Hopo Better Mineshafts: ー
 * Hopo Better Underwater Ruins: ー
-* Hope Better Ruined Portals: ー
+* Hopo Better Ruined Portals: ー
