@@ -16,7 +16,7 @@
 
 **Q. Is there a version for (game version)?**
 
-**A.** Tectonic is build for versions 1.19 and above. There is a 1.18.2 backport in development, but due to technical limitations it is impossible to make versions of Tectonic for anything before 1.18.2.
+**A.** Tectonic is build for versions 1.18.2 and above. Due to technical limitations it is impossible to make versions of Tectonic for anything before 1.18.2.
 
 
 
