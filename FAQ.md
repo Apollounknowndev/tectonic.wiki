@@ -4,7 +4,11 @@
 
 **Q. Should I choose the mod version or the datapack version?**
 
-**A.** The mod version has a fix for untranslated biome names built in. It also applies itself to all worlds you create. _Due to technical issues, this means you cannot create Superflat worlds with the Tectonic mod installed._
+**A.** The mod version and datapack version are mostly identical, so use whichever you prefer.
+
+**Q. What's the difference between the mod and datapack version?**
+
+**A.** The mod version has a fix for untranslated biome names built in and support for Large Biomes. It also applies itself to all worlds you create. _Due to technical issues, this means you cannot create Superflat worlds with the Tectonic mod installed._
 
 
 
