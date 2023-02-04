@@ -14,7 +14,7 @@
 
 **Q. Where is the config?**
 
-**A.** There is no config, so to modify the pack you will have to directly modify the code of the pack yourself. _A guide on how to modify the pack on your own is coming soon._
+**A.** There is no config, so to modify the pack you will have to directly modify the code of the pack yourself.
 
 
 
