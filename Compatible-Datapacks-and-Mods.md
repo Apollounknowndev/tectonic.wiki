@@ -1,23 +1,23 @@
 ## Tectonic Compatibilities
 This list will inform you of the datapacks and mods compatible (and incompatible) with Tectonic. If a datapack/mod is not on this list, it is likely untested, so you should test compatibility for yourself.
 
-- ❌ means zero compatibility with Tectonic.
-- ー means partial compatibility with Tectonic. *(This means there may be some issues such as custom structures not spawning in Tectonic biomes.)*
-- ✔️ means full compatibility with Tectonic.
+- ❌~ Zero compatibility with Tectonic.
+- ー ~ Partial compatibility with Tectonic.
+- ✔️~ Full compatibility with Tectonic.
 
 ***
 
 ### Worldgen Packs
 * Terralith: ✔️ (Use with the [Terratonic](https://www.planetminecraft.com/data-pack/terratonic/) datapack)
-* Arboria: ✔️ (As of [v1.0.2](https://github.com/ApolloDatapacks/tectonic/releases/tag/mc1.19-1.0.2))
-* Continents: ー (As of [v1.0.1](https://github.com/ApolloDatapacks/tectonic/releases/tag/mc1.19-1.0.1))
-* Biomes O Plenty: ー
-* Oh the Biomes You'll Go: ー
+* Arboria: ✔️ (Install BELOW Tectonic)
+* Continents: ー (Mushroom Fields and Island biomes are super rare, otherwise fine)
+* Any mod that requires Terrablender: ー (You may find stuff like mountain peak biomes on flat terrain, and river biomes on mountainous terrain.)
 * Red's Better Biomes: ❌
-* William Wyther's Overhauled Overworld: ❌
+* William Wyther's Overhauled Overworld: ー (Compatible mode MUST be used)
 
 
 ### Structure Packs
+For all packs marked with ー, their custom structures won't generate in Tectonic biomes.
 * Repurposed Structures: ✔️
 * ChoiceTheorem's Overhauled Villages: ✔️
 * Towns and Towers: ✔️
