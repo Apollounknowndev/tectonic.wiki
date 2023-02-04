@@ -11,9 +11,9 @@ This list will inform you of the datapacks and mods compatible (and incompatible
 * Terralith: ✔️ (Use with the [Terratonic](https://www.planetminecraft.com/data-pack/terratonic/) datapack)
 * Arboria: ✔️ (Install BELOW Tectonic)
 * Continents: ー (Mushroom Fields and Island biomes are super rare, otherwise fine)
-* Any mod that requires Terrablender: ー (You may find stuff like mountain peak biomes on flat terrain, and river biomes on mountainous terrain.)
-* Red's Better Biomes: ❌
+* Any mod that requires Terrablender: ー (You may find strange biome placement such as mountain peak biomes on flat terrain, and river biomes on mountainous terrain.)
 * William Wyther's Overhauled Overworld: ー (Compatible mode MUST be used)
+* Red's Better Biomes: ❌
 
 
 ### Structure Packs
